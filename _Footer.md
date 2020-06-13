@@ -1,7 +1,7 @@
 ```
 1 ssh spring mybaits 
 ```
-###
+
 ```
 2 java虚拟机jvm
 ```
@@ -16,15 +16,15 @@
 ```
 ```
 
-6 vue
+#6 vue
 ```
 ```
- 1 vue 
+1 vue 
  npm（cnpm） and node 安装
  npm install
- 2 引入js css
+2 引入js css
   样式和js文件，cdn方式
- 3 目录结构
+3 目录结构
  build 构建的文件
  node_modules 依赖的库模块
  index.html 项目首页，
