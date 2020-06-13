@@ -14,11 +14,11 @@
 ```
 5 java基础
 ```
+
+```
+6 vue
 ```
 
-#6 vue
-```
-```
 1 vue 
  npm（cnpm） and node 安装
  npm install
